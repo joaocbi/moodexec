@@ -1,0 +1,25 @@
+<svg width="760" height="540" viewBox="0 0 760 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="540" rx="32" fill="#091426"/>
+  <circle cx="629" cy="116" r="89" fill="url(#paint0_radial)"/>
+  <rect x="86" y="73" width="248" height="394" rx="28" fill="#11203A"/>
+  <rect x="128" y="114" width="164" height="44" rx="18" fill="#53C2FF" fill-opacity="0.18"/>
+  <rect x="128" y="181" width="130" height="16" rx="8" fill="#53C2FF"/>
+  <rect x="128" y="214" width="122" height="10" rx="5" fill="#7C8BA6"/>
+  <rect x="128" y="246" width="152" height="10" rx="5" fill="#7C8BA6"/>
+  <rect x="128" y="292" width="166" height="58" rx="18" fill="#0E1B31"/>
+  <rect x="385" y="102" width="286" height="86" rx="24" fill="#132540"/>
+  <rect x="385" y="223" width="234" height="72" rx="24" fill="#132540"/>
+  <rect x="437" y="331" width="197" height="90" rx="24" fill="#132540"/>
+  <path d="M334 270C386 270 387 145 438 145" stroke="#7BF2D0" stroke-width="12" stroke-linecap="round"/>
+  <path d="M334 270C391 270 375 259 438 259" stroke="#53C2FF" stroke-width="12" stroke-linecap="round"/>
+  <path d="M334 270C397 270 393 376 437 376" stroke="#7BF2D0" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="334" cy="270" r="42" fill="#53C2FF" fill-opacity="0.2" stroke="#53C2FF" stroke-width="2"/>
+  <path d="M312 270H356" stroke="#53C2FF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M334 248V292" stroke="#53C2FF" stroke-width="8" stroke-linecap="round"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(629 116) rotate(90) scale(89)">
+      <stop stop-color="#7BF2D0" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#7BF2D0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

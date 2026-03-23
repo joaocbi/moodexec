@@ -1,0 +1,26 @@
+<svg width="760" height="620" viewBox="0 0 760 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="620" rx="34" fill="#0A1629"/>
+  <circle cx="153" cy="132" r="93" fill="url(#paint0_radial)"/>
+  <circle cx="602" cy="160" r="118" fill="url(#paint1_radial)"/>
+  <rect x="98" y="110" width="564" height="396" rx="28" fill="#12213A" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="140" y="156" width="204" height="196" rx="22" fill="#172944"/>
+  <rect x="373" y="156" width="247" height="75" rx="20" fill="#172944"/>
+  <rect x="373" y="250" width="192" height="18" rx="9" fill="#53C2FF" fill-opacity="0.85"/>
+  <rect x="373" y="284" width="160" height="12" rx="6" fill="#7C8BA6"/>
+  <rect x="373" y="311" width="210" height="12" rx="6" fill="#7C8BA6"/>
+  <rect x="140" y="376" width="480" height="86" rx="24" fill="#0F1C31"/>
+  <path d="M182 418C220 363 291 336 353 357C408 375 449 435 514 440C553 443 591 428 621 405" stroke="#7BF2D0" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="278" cy="252" r="56" fill="#53C2FF" fill-opacity="0.2" stroke="#53C2FF" stroke-width="2"/>
+  <path d="M248 252H308" stroke="#53C2FF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M278 222V282" stroke="#53C2FF" stroke-width="10" stroke-linecap="round"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(153 132) rotate(90) scale(93)">
+      <stop stop-color="#7BF2D0" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#7BF2D0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="paint1_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(602 160) rotate(90) scale(118)">
+      <stop stop-color="#53C2FF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#53C2FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
